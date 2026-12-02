@@ -25,9 +25,10 @@ p {
  line-height: 2;
 }
 @media (max-width: 700px) {
-  .navigationbar
+  .navigationbar {
   flex-direction: column;
   gap: 12px;
+}
 }
 .navigationbar {
   display: flex;
