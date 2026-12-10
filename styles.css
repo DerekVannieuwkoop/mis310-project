@@ -84,3 +84,6 @@ cursor: pointer;
 cursor: pointer;
 font-size: 18px;
 }
+nav a {
+  color: white
+}
