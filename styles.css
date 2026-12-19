@@ -12,6 +12,7 @@ h1 {
 color:blue;
 font-size: 38px;
 font-weight: "bold";
+text-align: center
 }
 nav {
     background-color: black;
@@ -23,6 +24,8 @@ h2 {
 }
 p {
  line-height: 2;
+ text-align: center;
+ background-color: blue;
 }
 @media (max-width: 700px) {
   .navigationbar {
